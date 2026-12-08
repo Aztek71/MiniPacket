@@ -175,6 +175,8 @@ The goal is to progressively build a capable packet analyzer while keeping the p
 
 ---
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/aztek71/minipacket?utm_source=readme&utm_medium=badge)
+
 ## Author
 
 **Aztek71**

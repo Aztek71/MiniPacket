@@ -135,6 +135,7 @@ MiniWireshark
 ```
 
 *This diagram describes the logical separation of responsibilities. Actual project directories and class names may differ.*
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/aztek71/minipacket?utm_source=readme&utm_medium=badge)
 
 ---
 
@@ -174,8 +175,6 @@ MiniWireshark is an evolving personal project focused on understanding network p
 The goal is to progressively build a capable packet analyzer while keeping the protocol analysis engine modular and extensible.
 
 ---
-
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/aztek71/minipacket?utm_source=readme&utm_medium=badge)
 
 ## Author
 
